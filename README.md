@@ -1,12 +1,12 @@
-NeoEx Companion
+# NeoEx Companion
 
-Extend your NeoEx Launcher experience.
+**Extend your NeoEx Launcher experience.**
 
 Official companion application for NeoEx Launcher.
 
-"Platform" (https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
-"Price" (https://img.shields.io/badge/Price-Free-blue)
-"Status" (https://img.shields.io/badge/Status-In%20Development-orange)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
+![Price](https://img.shields.io/badge/Price-Free-blue)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 
 ---
 

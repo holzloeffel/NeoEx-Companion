@@ -1,3 +1,5 @@
+![NeoEx Companion](neoex-companion-banner.png)
+
 # NeoEx Companion
 
 **Extend your NeoEx Launcher experience.**
